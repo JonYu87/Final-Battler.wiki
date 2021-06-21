@@ -4,5 +4,5 @@ Final Battler is inspired by turn based JRPGs akin to the old school Final Fanta
 
 * [MVP List](https://github.com/JonYu87/Final-Battler/wiki/MVP-List)
 * [Technologies](https://github.com/JonYu87/Final-Battler/wiki/Technologies)
-[Timeline](https://github.com/JonYu87/Final-Battler/wiki/Timeline)
+* [Timeline](https://github.com/JonYu87/Final-Battler/wiki/Timeline)
 
